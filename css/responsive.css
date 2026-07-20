@@ -1,0 +1,197 @@
+@media(max-width:768px){
+
+    .nav-menu{
+
+        display:none;
+    }
+
+    .nav-buttons{
+
+        display:none;
+    }
+
+    .menu-toggle{
+
+        display:block;
+    }
+
+}
+.hero-content{
+
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-buttons{
+
+    justify-content:center;
+}
+
+.hero-text h1{
+
+    font-size:2.2rem;
+}
+@media(max-width:992px){
+
+    .tour-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .tour-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+@media(max-width:992px){
+
+    .features-grid{
+
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .features-grid{
+
+        grid-template-columns:1fr;
+    }
+
+}
+@media(max-width:992px){
+
+    .destination-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .destination-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+@media(max-width:768px){
+
+.stats-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+gap:40px;
+
+}
+
+}
+@media(max-width:992px){
+
+.testimonial-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:768px){
+
+.newsletter-content{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.newsletter-form{
+
+width:100%;
+
+}
+
+}
+@media(max-width:992px){
+
+.footer-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.footer-grid{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+}
+@media(max-width:992px){
+
+.filter-box{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:992px){
+
+.packages-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.packages-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:768px){
+
+.details-hero-content{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:768px){
+
+.highlight-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:768px){
+
+.include-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
