@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+
+</head>
+
+<body>
+
+<div class="admin-container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>TravelGo</h2>
+
+        <ul>
+
+            <li >
+                <a href="dashboard.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="packages.html">
+                    <i class="fa-solid fa-suitcase"></i>
+                    Packages
+                </a>
+            </li>
+
+            <li>
+                <a href="bookings.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Bookings
+                </a>
+            </li>
+
+            <li>
+                <a href="../index.html">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Website
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="admin-content">
+
+    <div class="page-header">
+
+        <div>
+
+            <h1>Edit Tour Package</h1>
+
+<p>Update the details of an existing travel package.</p>
+        </div>
+
+        <a href="packages.html" class="add-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to Packages
+
+        </a>
+
+    </div>
+
+    <div class="form-container">
+
+        <form id="packageForm">
+
+            <div class="admin-form-grid">
+
+                <div class="form-group">
+
+                    <label>Package Name</label>
+
+                    <input type="text" value="Bali Escape">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Destination</label>
+
+                    <input type="text" value="Bali, Indonesia">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Duration</label>
+
+                    <input type="text" value="5 Days / 4 Nights">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Price</label>
+
+                    <input type="number" value="24999">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Image URL</label>
+
+                    <input type="text" value="../images/hero/packages/bali.jpg">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Status</label>
+
+                    <select>
+
+                        <option>Active</option>
+
+                        <option>Inactive</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Description</label>
+
+                <textarea rows="6">
+
+Enjoy a relaxing Bali vacation featuring beautiful beaches, temples, waterfalls, island hopping, luxury accommodation, and unforgettable cultural experiences.
+
+</textarea>
+
+            </div>
+
+            <button type="submit" class="save-btn">
+
+                <i class="fa-solid fa-pen"></i>
+
+Update Package
+
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+</div>
+<script src="../js/packages-data.js"></script>
+<script src="../js/edit-package.js"></script>
+</body>
+
+</html>

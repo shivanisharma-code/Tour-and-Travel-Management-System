@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+
+</head>
+
+<body>
+
+<div class="admin-container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>TravelGo</h2>
+
+        <ul>
+
+            <li >
+                <a href="dashboard.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li >
+                <a href="packages.html">
+                    <i class="fa-solid fa-suitcase"></i>
+                    Packages
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="bookings.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Bookings
+                </a>
+            </li>
+
+            <li>
+                <a href="../index.html">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Website
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="admin-content">
+
+    <div class="page-header">
+
+        <div>
+
+            <h1>Manage Bookings</h1>
+
+            <p>View and manage all customer booking enquiries.</p>
+
+        </div>
+
+    </div>
+
+    <div class="table-container">
+
+        <table class="admin-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Name</th>
+                    <th>Package</th>
+                    <th>Date</th>
+                    <th>Travelers</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="bookingTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+</div>
+<script src="../js/admin-bookings.js"></script>
+</body>
+
+</html>

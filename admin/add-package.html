@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+
+</head>
+
+<body>
+
+<div class="admin-container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>TravelGo</h2>
+
+        <ul>
+
+            <li >
+                <a href="dashboard.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="packages.html">
+                    <i class="fa-solid fa-suitcase"></i>
+                    Packages
+                </a>
+            </li>
+
+            <li>
+                <a href="bookings.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Bookings
+                </a>
+            </li>
+
+            <li>
+                <a href="../index.html">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Website
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="admin-content">
+
+    <div class="page-header">
+
+        <div>
+
+            <h1>Add New Tour Package</h1>
+
+            <p>Create a new travel package for customers.</p>
+
+        </div>
+
+        <a href="packages.html" class="add-btn">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to Packages
+
+        </a>
+
+    </div>
+
+    <div class="form-container">
+
+        <form id="packageForm">
+
+            <div class="admin-form-grid">
+
+                <div class="form-group">
+
+                    <label>Package Name</label>
+
+                    <input
+    type="text"
+    id="packageName"
+    placeholder="Enter package name">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Destination</label>
+
+                    <input
+    type="text"
+    id="destination"
+    placeholder="Enter destination">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Duration</label>
+
+                    <input
+    type="text"
+    id="duration"
+    placeholder="Example: 5 Days">
+                </div>
+
+                <div class="form-group">
+
+                    <label>Price</label>
+
+                    <input
+    type="number"
+    id="price"
+    placeholder="Enter package price">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Image URL</label>
+
+                    <input
+    type="text"
+    id="image"
+    placeholder="Paste image URL">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Status</label>
+
+                    <select id="status">
+
+    <option>Active</option>
+
+    <option>Inactive</option>
+
+</select>
+
+                </div>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Description</label>
+
+                <textarea
+    id="description"
+    rows="6"
+    placeholder="Enter package description"></textarea>
+
+            </div>
+
+            <button type="submit" class="save-btn">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Save Package
+
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+</div>
+<script src="../js/packages-data.js"></script>
+<script src="../js/add-package.js"></script>
+</body>
+
+</html>

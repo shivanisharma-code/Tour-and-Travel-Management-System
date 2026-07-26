@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+
+</head>
+
+<body>
+
+<div class="admin-container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>TravelGo</h2>
+
+        <ul>
+
+            <li >
+                <a href="dashboard.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="packages.html">
+                    <i class="fa-solid fa-suitcase"></i>
+                    Packages
+                </a>
+            </li>
+
+            <li>
+                <a href="bookings.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Bookings
+                </a>
+            </li>
+
+            <li>
+                <a href="../index.html">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Website
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="admin-content">
+
+    <div class="page-header">
+
+        <div>
+
+            <h1>Manage Tour Packages</h1>
+
+            <p>
+                View, add, edit and delete travel packages.
+            </p>
+
+        </div>
+
+        <a href="add-package.html" class="add-btn">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Package
+
+        </a>
+
+    </div>
+
+    <div class="table-container">
+
+        <table class="admin-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Image</th>
+
+                    <th>Package</th>
+
+                    <th>Destination</th>
+
+                    <th>Duration</th>
+
+                    <th>Price</th>
+
+                    <th>Status</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="packageTableBody">
+
+</tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+</div>
+<script src="../js/packages-data.js"></script>
+<script src="../js/admin-packages.js"></script>
+</body>
+
+</html>
